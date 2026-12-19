@@ -16,6 +16,9 @@ The ready-to-install files are in [`dist`](dist), with their checksums in `SHA25
 
 **About fix-embeds:** "Fix links you receive" is off by default. When it's on, your computer contacts a third-party site for each supported link you receive, and that site can see your IP address.
 
+> [!WARNING]
+> Leave "Fix links you receive" off in this 1.4.0 build. It follows redirects to any address, so a preview site could send your computer somewhere else, and that server would see your IP address too. The version being added to Sunbird in [#805](https://github.com/sunbird-tools/sunbird/pull/805) only follows redirects to the expected sites. Use that one once it's released.
+
 ## Install
 
 You need the official Sunbird 0.8.5 or newer. I've only tested these on Windows 10.
